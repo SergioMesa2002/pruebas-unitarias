@@ -1,0 +1,15 @@
+{
+  "name": "ad-l11-1.0-20250804t214059z-1-001",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "jest": "^30.0.5"
+  }
+}
